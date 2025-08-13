@@ -28,7 +28,9 @@ export default function RootLayout({
 	return (
 		<html lang="en" suppressHydrationWarning>
 			<body className={`${fontSans.variable} ${fontMono.variable} font-sans antialiased `}>
-				<Providers>{children}</Providers>
+				<Providers>
+					<main className="flex mt-16">{children}</main>
+				</Providers>
 			</body>
 		</html>
 	);
